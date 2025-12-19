@@ -66,7 +66,7 @@ O nível do jogador é definido **exclusivamente pela quantidade de vitórias**:
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/calculadora-rankeadas.git
+git clone https://github.com/melpalme94/Calcuradora-Rankeada.git
 ```
 
 2. Acesse a pasta do projeto:
